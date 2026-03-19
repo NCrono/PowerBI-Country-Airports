@@ -53,7 +53,12 @@ Built using Power BI with:
 - Category-based bar and pie charts
 - Custom tooltip pages for aviation system explanations
 
+
 Image Attribution
 Some images used in this report (such as icons and visual representations of aviation navigation systems) were sourced from Google Images for educational and visualization purposes.
 All image copyrights belong to their respective owners.
 These images are used only for illustrative and non-commercial purposes, and no ownership is claimed over them.
+
+
+
+** Can download the latest csv files (airports, airport-frequencies, runways, navaids, countries, regions) from https://ourairports.com/data/ and connect the source file location in the Power Query for the respective files in Power BI to get the updated data.
